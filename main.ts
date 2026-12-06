@@ -706,7 +706,7 @@ function solve(cube: Cube, { maxLength = 22, nodes = Infinity, first = false }: 
 
 // Fixed node budgets (the only budgets: never the clock, never randomness).
 const INSURANCE_NODES = 10_000_000; // first solution, max 22 moves (measured worst ~2.6M)
-const IMPROVE_NODES = 40_000_000; // improvement search per cube. Measured on 6 sets
+const IMPROVE_NODES = 30_000_000; // improvement search per cube. Measured on 6 sets
 // (practice + 5 holdouts): 20M -> mean 684,605; 30M -> 694,124; 40M -> 695,463;
 // 60M is identical to 40M on every set tested, so 40M is the saturation point.
 // Local wall at 40M is ~20s of the 60s limit; at a 2x slower grader ~40s + init.
